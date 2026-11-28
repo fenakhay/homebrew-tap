@@ -1,22 +1,23 @@
 class Kwikibot < Formula
   desc "Command-line tool for talking to a MediaWiki wiki"
   homepage "https://github.com/fenakhay/kwikibot"
-  license "MIT"
-  version "1.4.0"
+  license "MPL-2.0"
+  version "1.5.0"
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/fenakhay/kwikibot/releases/download/v1.4.0/kwikibot-1.4.0-macos-arm64.tgz"
-    sha256 "9e54336d076bdc5510c843e7ae461d04aec4d70a8eced970df44fe7fbd0c4a02"
+    url "https://github.com/fenakhay/kwikibot/releases/download/v1.5.0/kwikibot-1.5.0-macos-arm64.tgz"
+    sha256 "173775c48bb10106518875ae442a3d8bbe192922aef7b9784e6ac0f24e8e942d"
   end
 
   on_linux do
-    url "https://github.com/fenakhay/kwikibot/releases/download/v1.4.0/kwikibot-1.4.0-linux-x64.tgz"
-    sha256 "040e94e4cb3d89df819985f3c4136075cbaa22606a59cb1d4f163b4606812adb"
+    url "https://github.com/fenakhay/kwikibot/releases/download/v1.5.0/kwikibot-1.5.0-linux-x64.tgz"
+    sha256 "c2c29c3d5f900b98aa18eaf952e7a7176c27f8d48975814f6547ff74cb3585c2"
   end
 
   def install
     bin.install "kwikibot"
+    generate_completions_from_executable(bin/"kwikibot", "completion", shells: [:bash, :fish])
   end
 
   test do
