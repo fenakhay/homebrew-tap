@@ -2,17 +2,17 @@ class Kwikibot < Formula
   desc "Command-line tool for talking to a MediaWiki wiki"
   homepage "https://github.com/fenakhay/kwikibot"
   license "MPL-2.0"
-  version "1.5.0"
+  version "1.6.0"
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/fenakhay/kwikibot/releases/download/v1.5.0/kwikibot-1.5.0-macos-arm64.tgz"
-    sha256 "173775c48bb10106518875ae442a3d8bbe192922aef7b9784e6ac0f24e8e942d"
+    url "https://github.com/fenakhay/kwikibot/releases/download/v1.6.0/kwikibot-1.6.0-macos-arm64.tgz"
+    sha256 "6f413695e2c8fca5df10b1cdf99f1da335e3295c447397f52e5aa20d8e04a819"
   end
 
   on_linux do
-    url "https://github.com/fenakhay/kwikibot/releases/download/v1.5.0/kwikibot-1.5.0-linux-x64.tgz"
-    sha256 "c2c29c3d5f900b98aa18eaf952e7a7176c27f8d48975814f6547ff74cb3585c2"
+    url "https://github.com/fenakhay/kwikibot/releases/download/v1.6.0/kwikibot-1.6.0-linux-x64.tgz"
+    sha256 "03c6f5d40f66f968f7f0b1ef045096be2a33ccae799ad4e5ab37dcf09762e89e"
   end
 
   def install
